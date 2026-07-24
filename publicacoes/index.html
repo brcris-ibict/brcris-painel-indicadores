@@ -20,9 +20,7 @@
         var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
         var resolvedTheme = storedTheme === "dark"
           ? "dark"
-          : storedTheme === "light"
-            ? "light"
-            : (prefersDark ? "dark" : "light");
+          : "light";
         document.documentElement.dataset.theme = resolvedTheme;
         document.documentElement.style.colorScheme = resolvedTheme;
       } catch (error) {
